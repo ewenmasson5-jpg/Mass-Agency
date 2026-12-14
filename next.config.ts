@@ -1,9 +1,7 @@
 import type { NextConfig } from "next";
 
+// Toutes les pages dépendent de l'utilisateur connecté : rendu dynamique classique.
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
   turbopack: {
     rules: {
       "*.css": {
